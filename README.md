@@ -30,7 +30,7 @@ Aplikasi web pencatatan tabungan siswa untuk sekolah dasar dan menengah di Indon
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/<username>/simpan.git
+git clone https://github.com/shodiqarifin/simpan.git
 cd simpan
 npm install
 ```
